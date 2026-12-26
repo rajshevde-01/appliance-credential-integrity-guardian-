@@ -1,0 +1,14 @@
+targets:
+  - host: "10.0.0.50"
+    type: "zyxel"
+  - host: "10.0.0.60"
+    type: "manageengine"
+
+scanning_params:
+  timeout: 10
+  user_agent: "CAIG-Security-Auditor/1.0"
+  verify_ssl: false
+
+reporting:
+  output_dir: "./reports"
+  format: "json"
